@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+
+# Large data stays out of ordinary Git
+data/raw/*
+!data/raw/**/.gitkeep
+data/processed/*
+!data/processed/**/.gitkeep
+
+# Model artifacts and generated outputs
+models/*
+!models/**/.gitkeep
+reports/figures/*
+!reports/figures/**/.gitkeep
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
